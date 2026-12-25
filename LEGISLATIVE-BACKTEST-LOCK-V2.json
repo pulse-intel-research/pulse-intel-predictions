@@ -1,0 +1,44 @@
+{
+ "backtest_tree": "e26ac493d7290539701cb0e8d90088e6469c5402",
+ "code_commit": "a9afde80dcbba0faeabea8fe0131784ddaeb8c73",
+ "excluded_bills": [
+  "202520260AB412",
+  "202520260AB566",
+  "202520260SB1130",
+  "202520260SB7"
+ ],
+ "frozen_commit": "7b1d6fbb540792b1757d2d1360da32887332ae08",
+ "heads": [
+  {
+   "etag": "4d08c24f-66177a5631300",
+   "last_modified": "Mon, 30 Nov 2026 05:26:04 GMT",
+   "size_bytes": 1292419663,
+   "utc": "2026-12-15T02:32:36Z"
+  },
+  {
+   "etag": "4d08c24f-66177a5631300",
+   "last_modified": "Mon, 30 Nov 2026 05:26:04 GMT",
+   "size_bytes": 1292419663,
+   "utc": "2026-12-25T03:33:56Z"
+  },
+  {
+   "etag": "4d08c24f-66177a5631300",
+   "last_modified": "Mon, 30 Nov 2026 05:26:04 GMT",
+   "note": "at lock",
+   "size_bytes": 1292419663,
+   "utc": "2026-12-25T03:34:14Z"
+  }
+ ],
+ "holdout_export": {
+  "etag": "4d08c24f-66177a5631300",
+  "last_modified": "Mon, 30 Nov 2026 05:26:04 GMT",
+  "size_bytes": 1292419663,
+  "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip"
+ },
+ "note": "Plan v2, section 7, step 4. No 2025-26 table was read before this file was committed. The holdout runs once, from code_commit.",
+ "plan": {
+  "file": "LEGISLATIVE-BACKTEST-PLAN-v2.md",
+  "registry_commit": "b2003d1bc9156d3e570cb82ad0fd21929eeeca25",
+  "sha256": "e67b29ef1becdb066d499ed8071001a976bf92127c907f75c0dd7ff464794c9c"
+ }
+}
